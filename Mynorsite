@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About | Mynor Cuyun</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="logo">
+      <a href="index.html" style="text-decoration:none;color:inherit;">Mynor Cuyun</a>
+    </div>
+    <ul>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="featured">
+  <h2>About</h2>
+  <p>
+    I’m an FIU Professional MBA candidate (May 2026) with 14 years of leadership experience,
+    focused on strategy, operations, and data-driven decision making.
+  </p>
+
+  <div class="highlights">
+    <div class="card">Miami Beach, FL</div>
+    <div class="card">Strategy & Operations</div>
+    <div class="card">Analytics & Negotiation</div>
+  </div>
+</main>
+
+<footer>
+  <p>© 2026 Mynor Cuyun</p>
+</footer>
+
+</body>
+</html>

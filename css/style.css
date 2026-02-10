@@ -1,0 +1,134 @@
+cat > css/style.css <<'CSS'
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  color: #1f2933;
+  background: #ffffff;
+  line-height: 1.6;
+}
+
+header { border-bottom: 1px solid #e5e7eb; }
+
+nav {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo { font-weight: 700; letter-spacing: 0.2px; }
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.25rem;
+  padding: 0;
+  margin: 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: #1f2933;
+  font-weight: 500;
+}
+
+nav a:hover { text-decoration: underline; }
+
+main { padding-bottom: 2rem; }
+
+.hero {
+  max-width: 850px;
+  margin: 4rem auto 2rem;
+  padding: 0 1rem;
+}
+
+.hero h1 { font-size: 2.6rem; margin: 0 0 0.5rem; }
+
+.subtitle {
+  font-size: 1.25rem;
+  color: #374151;
+  margin: 0.25rem 0 1rem;
+}
+
+.description { margin: 0; }
+
+.buttons { margin-top: 1.75rem; }
+
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.25rem;
+  border-radius: 8px;
+  text-decoration: none;
+  margin-right: 0.75rem;
+  font-weight: 600;
+}
+
+.primary { background: #0f766e; color: #fff; }
+.primary:hover { opacity: 0.92; }
+
+.secondary { border: 1px solid #0f766e; color: #0f766e; }
+.secondary:hover { background: #f0fdfa; }
+
+.meta {
+  margin-top: 1.25rem;
+  color: #6b7280;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.highlights {
+  max-width: 1100px;
+  margin: 2.5rem auto;
+  padding: 0 1rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  padding: 1rem 1.25rem;
+  background: #f3f4f6;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+.featured {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.featured h2 { margin: 0 0 1rem; }
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.project {
+  border: 1px solid #e5e7eb;
+  padding: 1.25rem;
+  border-radius: 12px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.project:hover { background: #fafafa; }
+
+footer {
+  border-top: 1px solid #e5e7eb;
+  text-align: center;
+  padding: 1.5rem 1rem;
+  margin-top: 3rem;
+  font-size: 0.95rem;
+}
+
+.footer-links a { text-decoration: none; }
+.footer-links a:hover { text-decoration: underline; }
+CSS
